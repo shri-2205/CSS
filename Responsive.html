@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Responsive Example</title>
+ <meta name="viewport" content="width=device-width, inital-scale=1.0">
+ <style>
+ .container {
+ display: flex;
+ flex-wrap: wrap;
+ }
+ .box {
+ background: lightblue;
+ margin: 10px;
+ padding: 20px;
+ flex: 1 1 200px; /* Grow, shrink, base size */
+ }
+ </style>
+</head>
+<body>
+<h2>Responsive Layout</h2>
+<div class="container">
+ <div class="box">Box 1</div>
+ <div class="box">Box 2</div>
+ <div class="box">Box 3</div>
+</div>
+</body>
+</html>
+
+<!--Any device la open pannalum layout break aagama correct-aa varanum —
+athu than responsive.-->
+
+<!--🔥 Simple Difference
+display:flex	                flex-wrap
+Flex container create pannum	Items next line ku pogalama nu control pannum
+Mandatory	                    Optional
+Layout start pannum	Responsive help pannum-->

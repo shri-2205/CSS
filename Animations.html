@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, inital-scale=1.0">
+ <title>CSS3 Animation Example</title>
+ <style>
+ /* Defne Animaton */
+ @keyframes moveBox {
+ 0% { left: 0; top: 0; background: tomato; }
+ 25% { left: 500px; top: 0; background: orange; }
+ 50% { left: 500px; top: 200px; background: green; }
+ 75% { left: 0; top: 200px; background: blue; }
+ 100% { left: 0; top: 0; background: tomato; }
+ }
+ /* Box Style */
+ .box {
+ position: relative;
+ width: 100px;
+ height: 100px;
+ background: tomato;
+ animation: moveBox 12s infinite linear;
+ }
+ </style>
+</head>
+<body>
+ <h2>CSS3 Animation Example</h2>
+ <div class="box"></div>
+</body>
+  <h2>CSS3 Animation Example</h2>
+  <div class="box"></div>
+</body>
+</html>

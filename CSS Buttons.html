@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, inital-scale=1.0">
+ <title>CSS3 Buttons Example</title>
+ <style>
+ /* Common Buton Style */
+ .btn {
+ background: blue; /* background color */
+ color: white; /* text color */
+ padding: 10px 20px; /* inside spacing */
+ border: none; /* default border remove */
+ border-radius: 8px; /* corner round */
+ cursor: pointer; /* mouse pointer change */
+ font-size: 16px;
+ transition: 0.9s; /* smooth efect for hover (1ms, 0.9s) */
+ }
+
+ /* Hover Efect */
+ .btn:hover {
+ background: darkblue;
+ }
+
+ /* Extra Styles for Demo */
+ .btn-success {
+ background: green;
+ }
+  .btn-success:hover {
+    background: darkgreen;
+  }
+ .btn-danger {
+ background: red;
+ }
+ .btn-danger:hover { /* hover: design change */
+ background: darkred;
+ }
+ </style>
+</head>
+<body>
+ <h2>CSS3 Buton Examples</h2>
+ <!-- Default Blue Buton -->
+ <button class="btn">Click Me</button>
+ <!-- Green Buton -->
+ <button class="btn btn-success">Submit</button>
+ <!-- Red Buton -->
+ <button class="btn btn-danger">Delete</button>
+</body>
+</html>

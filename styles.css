@@ -1,0 +1,51 @@
+.box{
+    border:2px solid black;
+    margin:20px;
+    padding:20px;
+    height:200px;
+}
+/*Stactic*/
+.static-box{
+    position: static;
+    background-color:aqua
+}
+/*Relative*/
+.relative-box{
+    Position:relative;
+    /* top:20px;  move down */
+    /* left:30px; move right */
+    bottom:20px; /*move up*/
+    right:30px; /*mpve left*/
+    background-color: blueviolet;
+}
+/*Absolute*/
+.absolute-parent{
+    position:relative;
+    background-color:coral;
+    height:200px;
+}
+.absolute-child{
+    Position:absolute;
+    top:40px;
+    left:50px;
+    background-color:red;
+    height:200px;
+}
+/*Fixed*/
+.fixed-box{
+    position:fixed;
+    top:10px;
+    right:10px;
+    background-color:orange;
+    color:white;
+    padding:10px;
+}
+/*Sticky*/
+.sticky-box{
+    position:sticky;
+    top:0;
+    background-color: brown;
+    color:white;
+    padding:10px;
+
+}
